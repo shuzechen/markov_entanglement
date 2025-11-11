@@ -1,3 +1,10 @@
+# Exposure
+.DS_Store
+setup.py
+tests/
+markov_entanglement/
+examples/demo.py
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
